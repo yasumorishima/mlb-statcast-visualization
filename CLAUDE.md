@@ -12,6 +12,7 @@ Statcast visualisation notebooks (pybaseball + DuckDB + matplotlib) on Japanese 
 - 2026-02: root notebooks (Ohtani spray chart / heat map, Darvish, Imanaga, Senga, Kikuchi) with `.py` copies; Zenn articles linked in README.
 - 2026-10-08: the old `mlb-data-analysis` repo merged with its history into `analyses-2022-2024/` (PR #3, merge `94191cc`; that repo is archived and points here); root `LICENSE` MIT; Zenn/Colab links fixed. `update-2026/` added (PR #4, `b97b366`): per-season arsenal GIFs for four pitchers, checked against Savant's pitch-movement leaderboard before drawing (102/102 pitch counts equal, movement within 0.13 in, measured 2026-10-08).
 - 2026-11-01: this file written for cloud. Nothing run. The six Zenn links in README answered HTTP 200 (checked from the owner's PC).
+- 2026-12-03 (cloud, owner: 「各レポジトリ、非エンジニアでも分かるように…」): README got a plain-Japanese 「ひと目でわかる」 section at the top (what the repo shows, how to read the movement chart, the Kikuchi 2026 result quoted from the existing 2026 section, a Mermaid flow); it reuses the existing `update-2026/kikuchi_2026.gif` (no new image, no notebook added or removed, so the profile README's notebook count is unchanged).
 
 ## What this is
 - Root: `*_20xx_20xx.ipynb` + same-name `.py` (Colab; `!pip` lines commented out in the `.py`).
